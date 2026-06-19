@@ -1,0 +1,6 @@
+{
+  "name": "ElectroMart Pro",
+  "description": "Premium electronic e-commerce mobile application with highly polished Material 3 UI, custom product listings, comprehensive specs, active checkout flows, live delivery tracking, and a smart Gemini-powered AI Shopping Assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
